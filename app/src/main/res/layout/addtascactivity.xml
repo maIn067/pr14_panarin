@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/turquoise"
+    android:orientation="vertical">
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/settask"
+            android:textColor="@color/white"
+            android:textSize="24dp"
+            android:textStyle="bold"
+            android:layout_margin="19dp" />
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/buttonarrowleft"
+            android:src="@drawable/arrow1"
+            android:layout_margin="13dp" />
+    </TableRow>
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <EditText
+            android:layout_width="312dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="24dp"
+            android:layout_marginTop="116dp"
+            android:layout_marginRight="24dp"
+            android:background="@drawable/bg_headtaskbar"
+            android:hint="@string/headtask"
+            android:paddingLeft="10dp"
+            android:paddingTop="6dp"
+            android:paddingBottom="5dp"
+            android:textSize="18dp" />
+    </TableRow>
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginLeft="24dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginRight="24dp">
+
+            <EditText
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginRight="8dp"
+                android:background="@drawable/bg_headtaskbar"
+                android:textColor="@color/gray"
+                android:hint="@string/a16_30"
+                android:paddingLeft="10dp"
+                android:paddingTop="6dp"
+                android:paddingBottom="5dp"
+                android:textSize="18dp"
+                android:gravity="center"
+                android:drawableLeft="@drawable/clockgray" />
+
+            <EditText
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginLeft="8dp"
+                android:background="@drawable/bg_headtaskbar"
+                android:textColor="@color/gray"
+                android:hint="@string/date"
+                android:paddingLeft="10dp"
+                android:paddingTop="6dp"
+                android:paddingBottom="5dp"
+                android:textSize="18dp"
+                android:gravity="center"
+                android:drawableLeft="@drawable/calendargray" />
+        </LinearLayout>
+    </TableRow>
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <EditText
+            android:layout_width="312dp"
+            android:layout_height="96dp"
+            android:layout_marginLeft="24dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginRight="24dp"
+            android:background="@drawable/bg_headtaskbar"
+            android:hint="@string/description_task"
+            android:paddingLeft="10dp"
+            android:paddingTop="10dp"
+            android:textSize="18dp"
+            android:gravity="top"
+            android:inputType="textMultiLine" />
+    </TableRow>
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:layout_width="312dp"
+            android:layout_height="48dp"
+            android:layout_marginLeft="24dp"
+            android:layout_marginTop="269dp"
+            android:layout_marginRight="75dp"
+            android:background="@drawable/button_green"
+            android:text="@string/save_task"
+            android:textColor="@color/white"
+            android:textSize="18dp"
+            android:textAllCaps="false"/>
+    </TableRow>
+
+</TableLayout>

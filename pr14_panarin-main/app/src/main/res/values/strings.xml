@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">pr14_panarin</string>
+    <string name="alarm">Будильник</string>
+    <string name="a7_30">07:30</string>
+    <string name="a8_00">08:00</string>
+    <string name="setbud">Добавить будильник</string>
+</resources>

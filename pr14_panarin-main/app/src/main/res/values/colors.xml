@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="turquoise">#60D394</color>
+    <color name="coral">#EE6055</color>
+    <color name="gold">#FFD97D</color>
+    <color name="mint">#AAF683</color>
+    <color name="lightcoral">#FF9B85</color>
+
+</resources>
